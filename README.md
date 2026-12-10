@@ -25,11 +25,15 @@ Known Issues / Current Limitations
 • This is a Lite demo build; certain scenes, audio cues, or archival entries may still be in progress.
 • [Add any browser-specific quirks, mobile touch-control notes, or loading issues you want testers to watch out for]
 
+
 How to Test
 
-1. Open the live demo link in a modern desktop or mobile browser.
-2. Click Board the boat to begin the ride, or open the Field guide / Ride map to explore individual stops.
-3. Test the Compare photo overlays and UI toggles throughout the 3:16 float.
+1. Click the green <> Code button in the top-right corner of GitHub and download the ZIP file.
+2. Open your Files (File Explorer / Finder), double-click on the zipped folder, and double-click the .html file to launch the game in your browser.
+3. Press F11 to enter full screen.
+4. Click Board the boat to begin the ride, or open the Field guide / Ride map to explore individual stops.
+5. Test the Compare photo overlays and UI toggles throughout the 3:16 float.
+   
 
 Playtest Feedback
 
